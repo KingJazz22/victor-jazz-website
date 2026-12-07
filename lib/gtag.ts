@@ -1,4 +1,5 @@
 export const GADS_ID = 'AW-18200806862'
+export const GA_MEASUREMENT_ID = 'G-43FWJVMJJ8'
 
 // After creating conversion actions in Google Ads (Goals → Conversions → [action] → Tag setup),
 // paste each label here. Format: 'AbCDeFgHijK'
