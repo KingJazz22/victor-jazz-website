@@ -7,7 +7,7 @@ import Footer from '@/components/layout/Footer'
 import StickyMobile from '@/components/layout/StickyMobile'
 import { SITE_CONFIG } from '@/lib/constants'
 import { generateSchemaGraph } from '@/lib/schema'
-import { GADS_ID } from '@/lib/gtag'
+import { GADS_ID, GA_MEASUREMENT_ID } from '@/lib/gtag'
 import GtagLoader from '@/components/GtagLoader'
 import CookieBanner from '@/components/CookieBanner'
 import { CONSENT_REGIONS, CONSENT_STORAGE_KEY } from '@/lib/consent'
@@ -183,6 +183,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             gtag('set', 'ads_data_redaction', true);
             gtag('js', new Date());
             gtag('config', '${GADS_ID}');
+            gtag('config', '${GA_MEASUREMENT_ID}');
           `}
         </Script>
         <GtagLoader />
