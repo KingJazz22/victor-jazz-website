@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import ShowAllButton from '@/components/ui/ShowAllButton'
 import SectionHeading from '@/components/ui/SectionHeading'
 import VideoCard from '@/components/ui/VideoCard'
 import AnimatedSection from '@/components/ui/AnimatedSection'
@@ -8,6 +9,7 @@ import { GALLERY_VIDEOS } from '@/lib/constants'
 
 export default function VideoGallerySection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
+  const [showAll, setShowAll] = useState(false)
 
   return (
     <section
@@ -24,7 +26,7 @@ export default function VideoGallerySection() {
         </AnimatedSection>
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-          {GALLERY_VIDEOS.map((video, i) => (
+          {GALLERY_VIDEOS.slice(0, showAll ? undefined : 8).map((video, i) => (
             <VideoCard
               key={video.src}
               src={video.src}
@@ -35,6 +37,8 @@ export default function VideoGallerySection() {
             />
           ))}
         </div>
+
+        {!showAll && <ShowAllButton label={`Show all ${GALLERY_VIDEOS.length} videos`} onClick={() => setShowAll(true)} />}
 
         <AnimatedSection className="mt-12 text-center">
           <a

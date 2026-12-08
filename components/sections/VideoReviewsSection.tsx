@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import ShowAllButton from '@/components/ui/ShowAllButton'
 import Image from 'next/image'
 import AnimatedSection from '@/components/ui/AnimatedSection'
 import SectionHeading from '@/components/ui/SectionHeading'
@@ -138,6 +139,7 @@ function ReviewCard({
 
 export default function VideoReviewsSection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
+  const [showAll, setShowAll] = useState(false)
 
   return (
     <section
@@ -154,7 +156,7 @@ export default function VideoReviewsSection() {
         </AnimatedSection>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3 md:gap-4">
-          {VIDEO_REVIEWS.map((review, i) => (
+          {VIDEO_REVIEWS.slice(0, showAll ? undefined : 6).map((review, i) => (
             <ReviewCard
               key={review.src}
               {...review}
@@ -163,6 +165,8 @@ export default function VideoReviewsSection() {
             />
           ))}
         </div>
+
+        {!showAll && <ShowAllButton label={`Show all ${VIDEO_REVIEWS.length} reviews`} onClick={() => setShowAll(true)} />}
       </div>
     </section>
   )

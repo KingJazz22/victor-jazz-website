@@ -103,8 +103,6 @@ function generateLocalBusinessSchema() {
       latitude: 34.7754,
       longitude: 32.4228,
     },
-    priceRange: '€€€',
-    currenciesAccepted: 'EUR, GBP',
     openingHours: 'Mo-Su 09:00-22:00',
     aggregateRating: {
       '@type': 'AggregateRating',
@@ -165,7 +163,7 @@ function generateMusicGroupSchema() {
     description: SITE_CONFIG.description,
     url: SITE_CONFIG.url,
     image: { '@id': `${SITE_CONFIG.url}/#portrait` },
-    genre: ['Jazz', 'Pop', 'Soul', 'Classical'],
+    genre: ['Jazz', 'Pop', 'Soul', 'R&B', 'Funk', 'Disco', 'House', 'Afro House', 'Bossa Nova', 'Latin', 'Lounge', 'Classical'],
     foundingLocation: {
       '@type': 'Place',
       name: 'Cyprus',
@@ -182,7 +180,7 @@ function generatePersonSchema() {
     name: 'Victor Jazz',
     // Other names the same performer is listed under (Google Business Profile, FixTheMusic,
     // Entertainers Worldwide), so Google/Gemini merge them into one entity.
-    alternateName: ['Sax Mansion', 'Paphos Sax & DJ', 'Victor Jazz Sax'],
+    alternateName: ['Victor Previtalli', 'Sax Mansion', 'Paphos Sax & DJ', 'Victor Jazz Sax'],
     jobTitle: 'Professional Wedding Saxophonist',
     description: SITE_CONFIG.description,
     image: [{ '@id': `${SITE_CONFIG.url}/#portrait` }, ...galleryImages(), ...externalImages()],
@@ -200,6 +198,14 @@ function generatePersonSchema() {
       'Mother–Daughter Dance',
       'Cyprus Wedding Packages',
       'Paphos Wedding Venues',
+      'Destination Wedding Entertainment',
+      'Ibiza-Style Saxophone',
+      'Afro House and Deep House Saxophone',
+      'Live Saxophone over Electronic Music',
+      'Smooth Jazz, Funk, Soul and Bossa Nova',
+      'Alto, Tenor and Soprano Saxophone',
+      'Flute',
+      'Yacht, Villa and Beach Club Entertainment',
     ],
     // Mirrors the credits on the /about page.
     disambiguatingDescription: `Saxophonist who has played ${CREDITS.festivals.join(' and ')}, opened for ${CREDITS.opened}, and shared the stage with ${CREDITS.playedWith.join(', ')}.`,

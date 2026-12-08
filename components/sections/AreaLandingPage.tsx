@@ -180,7 +180,7 @@ export default function AreaLandingPage(p: AreaPageProps) {
               <div key={pk.id} className="glass rounded-xl p-6 text-center">
                 <h3 className="font-serif text-xl font-light mb-1">{pk.name}</h3>
                 <p className="text-[#8a8a8a] text-xs uppercase tracking-[0.15em] mb-4">{pk.tagline}</p>
-                <p className="font-serif text-3xl text-[#c9a96e] font-light">from {pk.currency}{pk.from}</p>
+                <p className="text-[#c9a96e] text-sm">Personalised quote</p>
                 <p className="text-[#8a8a8a] text-xs mt-1">{pk.duration}</p>
               </div>
             ))}

@@ -117,7 +117,7 @@ export default function ResortContactForm() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+      <div>
         <div>
           <label htmlFor="season" className={labelClass}>Desired Period *</label>
           <input
@@ -128,21 +128,6 @@ export default function ResortContactForm() {
             {...register('season')}
           />
           {errors.season && <p className="mt-1.5 text-red-400 text-xs" role="alert">{errors.season.message}</p>}
-        </div>
-
-        <div>
-          <label htmlFor="budget" className={labelClass}>Monthly Budget</label>
-          <select
-            id="budget"
-            className={cn(inputClass, 'cursor-pointer')}
-            {...register('budget')}
-          >
-            <option value="">Prefer to discuss</option>
-            <option value="Under €2,000/month">Under €2,000/month</option>
-            <option value="€2,000–4,000/month">€2,000–4,000/month</option>
-            <option value="€4,000–6,000/month">€4,000–6,000/month</option>
-            <option value="€6,000+/month">€6,000+/month</option>
-          </select>
         </div>
       </div>
 

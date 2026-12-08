@@ -63,7 +63,7 @@ export default function PaphosPage() {
         },
         {
           q: 'How much does a wedding saxophonist cost in Paphos?',
-          a: 'Packages start from €350 for the ceremony, €600 for ceremony and cocktail hour, and €900 for the full day including the evening. The final quote depends on your date, venue and timings.',
+          a: 'Victor does not publish fixed prices. Every quote is personalised to your date, venue, timings and the music you want. Send your details on WhatsApp or the enquiry form and he replies within 24 hours.',
         },
         {
           q: 'Can you play the ceremony and the party?',

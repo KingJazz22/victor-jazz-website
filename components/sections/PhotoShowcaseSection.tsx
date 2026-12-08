@@ -1,9 +1,15 @@
+'use client'
+
+import { useState } from 'react'
+import ShowAllButton from '@/components/ui/ShowAllButton'
 import Image from 'next/image'
 import SectionHeading from '@/components/ui/SectionHeading'
 import AnimatedSection from '@/components/ui/AnimatedSection'
 import { PHOTO_GALLERY } from '@/lib/constants'
 
 export default function PhotoShowcaseSection() {
+  const [showAll, setShowAll] = useState(false)
+
   return (
     <section
       id="photos"
@@ -19,7 +25,7 @@ export default function PhotoShowcaseSection() {
         </AnimatedSection>
 
         <div className="columns-2 md:columns-3 gap-3">
-          {PHOTO_GALLERY.map((photo) => (
+          {PHOTO_GALLERY.slice(0, showAll ? undefined : 9).map((photo) => (
             <div key={photo.src} className="break-inside-avoid mb-3">
               <div className="overflow-hidden rounded-lg bg-[#141414] group">
                 <Image
@@ -35,6 +41,8 @@ export default function PhotoShowcaseSection() {
             </div>
           ))}
         </div>
+
+        {!showAll && <ShowAllButton label={`Show all ${PHOTO_GALLERY.length} photos`} onClick={() => setShowAll(true)} />}
       </div>
     </section>
   )

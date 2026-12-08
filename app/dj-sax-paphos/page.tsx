@@ -49,7 +49,7 @@ const VIDEOS = [
 
 const HOW_IT_WORKS = [
   { title: 'Live sax over the DJ', body: 'Victor improvises live saxophone over the DJ, from the first drinks to the last song. It is not a backing track: every set is played live and follows your crowd.' },
-  { title: 'The music',            body: 'House, Ibiza and Afro-house, funk and pop floor-fillers, with a jazzy start for sunset drinks. Tell Victor the songs you love and the ones to avoid.' },
+  { title: 'The music',            body: 'Afro house, deep, melodic, organic, progressive and tropical house, Ibiza classics, funk, disco and pop floor-fillers, with a chill-out lounge start for sunset sessions. Tell Victor the songs you love and the ones to avoid.' },
   { title: 'Your DJ or ours',      body: 'Victor plays alongside your wedding or venue DJ, or brings a curated house mix for a sax-led set. Professional wireless PA included.' },
 ]
 
@@ -64,7 +64,7 @@ const FAQS = [
   },
   {
     q: 'How much does DJ + Sax cost in Paphos?',
-    a: 'Prices depend on the date, venue and length. DJ + Sax is part of the Full Experience package (from €900), or it can be booked as a party set on its own. Send your date and venue on WhatsApp for a quote within 24 hours.',
+    a: 'Victor does not publish fixed prices. Every quote is personalised to your date, venue, timings and the music you want. Send your details on WhatsApp or the enquiry form and he replies within 24 hours.',
   },
   {
     q: 'Where do you perform?',

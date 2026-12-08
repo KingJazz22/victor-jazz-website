@@ -43,7 +43,6 @@ export const SITE_CONFIG = {
   },
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? 'hello@victorjazz.com',
   location: 'Paphos, Cyprus',
-  priceRange: '€€€',
   // One official photo used everywhere (link previews, schema, Google, directories) so
   // search engines and AI assistants consistently tie this face to the Victor Jazz name.
   portrait: '/images/victor-jazz-wedding-saxophonist-cyprus.jpg',
@@ -408,8 +407,6 @@ export const PACKAGES = [
     id: 'ceremony',
     name: 'Ceremony',
     tagline: 'The perfect beginning',
-    from: '350',
-    currency: '€',
     duration: 'Up to 45 min',
     featured: false,
     includes: [
@@ -424,8 +421,6 @@ export const PACKAGES = [
     id: 'celebration',
     name: 'Celebration',
     tagline: 'Ceremony & cocktail hour',
-    from: '600',
-    currency: '€',
     duration: 'Up to 2.5 hrs',
     featured: true,
     includes: [
@@ -441,8 +436,6 @@ export const PACKAGES = [
     id: 'fullday',
     name: 'Full Experience',
     tagline: 'The complete day',
-    from: '900',
-    currency: '€',
     duration: 'All day',
     featured: false,
     includes: [
